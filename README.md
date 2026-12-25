@@ -125,7 +125,7 @@ catan-commander/
 │   ├── types/              # TypeScript interfaces
 │   ├── utils/              # Hex math and geometry utilities
 │   └── hooks/              # React hooks (future)
-├── claude.md               # Project planning document
+├── CLAUDE.md               # Project planning document
 └── README.md               # This file
 ```
 
