@@ -2,6 +2,10 @@
 
 A local game assistant for Settlers of Catan that provides strategic recommendations for initial settlement and road placement.
 
+## Working here
+
+**General ways of working** (scope, planning, lifecycle, code, safety) are in the personal master, "Rishi's ways of working", and aren't repeated here. If it isn't already in your context, read it in `rsriram717/dante` at `docs/ways-of-working.md`, or tell me you can't. This file covers only what's specific to this repo, and wins where they differ.
+
 ## Project Overview
 
 Catan Commander helps players make optimal initial placement decisions by visualizing the board and analyzing resource probability, hex positioning, and strategic value.
@@ -327,7 +331,7 @@ catan-commander/
 ├── tsconfig.json
 ├── tailwind.config.js
 ├── vite.config.ts
-├── claude.md                      # This file
+├── CLAUDE.md                      # This file
 └── README.md
 ```
 
